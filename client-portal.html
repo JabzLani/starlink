@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Portal | StarLink Management</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/portal.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Dashboard Navigation -->
+    <nav class="dashboard-nav">
+        <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-satellite"></i></div>
+            <div class="logo-text" style="font-size: 1.5rem;">Star<span>Link</span></div>
+        </a>
+
+        <div class="user-profile">
+            <div style="text-align: right; display: none;" id="userHeaderInfo">
+                <div style="font-weight: 600; color: var(--navy);" id="headerUserName">Loading...</div>
+                <div style="font-size: 0.8rem; color: var(--dark-gray);" id="headerUserRole">Client</div>
+            </div>
+            <div class="user-avatar" id="headerUserAvatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <button id="logoutBtn" class="btn-outline" style="padding: 5px 15px; font-size: 0.9rem;">Sign Out</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-road"></i> Development Plan</a></li>
+                <li><a href="#"><i class="fas fa-calendar"></i> Calendar</a></li>
+                <li><a href="#"><i class="fas fa-comments"></i> Messages <span
+                            style="margin-left: auto; background: var(--electric-blue); color: white; padding: 2px 8px; border-radius: 10px; font-size: 0.8rem;">3</span></a>
+                </li>
+                <li><a href="#"><i class="fas fa-file-contract"></i> Documents</a></li>
+                <li><a href="#"><i class="fas fa-search-dollar"></i> Finances</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+            <!-- Welcome Banner -->
+            <div class="welcome-banner">
+                <h1 id="welcomeMessage">Welcome back!</h1>
+                <p>Here's what's happening with your career today.</p>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Next Milestone</h3>
+                    <div class="stat-value">Deal Review</div>
+                    <div class="stat-meta">Due in 3 days</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Upcoming Events</h3>
+                    <div class="stat-value">3 Events</div>
+                    <div class="stat-meta">This week</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Goals Progress</h3>
+                    <div class="stat-value">84%</div>
+                    <div class="stat-meta">12/15 Completed</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Profile Views</h3>
+                    <div class="stat-value">1,204</div>
+                    <div class="stat-meta"><i class="fas fa-arrow-up"></i> 12% vs last month</div>
+                </div>
+            </div>
+
+            <!-- Content Grid -->
+            <div class="content-grid">
+                <!-- Recent Activity -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Recent Activity</h2>
+                        <a href="#" style="color: var(--electric-blue); text-decoration: none; font-size: 0.9rem;">View
+                            All</a>
+                    </div>
+
+                    <div class="list-item">
+                        <div class="list-icon"><i class="fas fa-file-signature"></i></div>
+                        <div class="list-content">
+                            <div class="list-title">Contract Updated</div>
+                            <div class="list-subtitle">Nike Sponsorship Agreement v2.1</div>
+                        </div>
+                        <div class="list-action">View</div>
+                    </div>
+
+                    <div class="list-item">
+                        <div class="list-icon"><i class="fas fa-calendar-check"></i></div>
+                        <div class="list-content">
+                            <div class="list-title">Event Confirmed</div>
+                            <div class="list-subtitle">Charity Gala Dinner - June 12</div>
+                        </div>
+                        <div class="list-action">Details</div>
+                    </div>
+
+                    <div class="list-item">
+                        <div class="list-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="list-content">
+                            <div class="list-title">New Message</div>
+                            <div class="list-subtitle">From: Sarah Jenkins (Agent)</div>
+                        </div>
+                        <div class="list-action">Reply</div>
+                    </div>
+
+                    <div class="list-item">
+                        <div class="list-icon"><i class="fas fa-video"></i></div>
+                        <div class="list-content">
+                            <div class="list-title">Meeting Scheduled</div>
+                            <div class="list-subtitle">Strategy Review - Tomorrow, 2:00 PM</div>
+                        </div>
+                        <div class="list-action">Join</div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions / Sidebar Widgets -->
+                <div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h2>My Team</h2>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 15px;">
+                            <div style="display: flex; align-items: center;">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Agent"
+                                    style="width: 40px; height: 40px; border-radius: 50%; margin-right: 10px;">
+                                <div>
+                                    <div style="font-weight: 600; font-size: 0.9rem;">Sarah Jenkins</div>
+                                    <div style="font-size: 0.8rem; color: var(--dark-gray);">Lead Agent</div>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: center;">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Manager"
+                                    style="width: 40px; height: 40px; border-radius: 50%; margin-right: 10px;">
+                                <div>
+                                    <div style="font-weight: 600; font-size: 0.9rem;">David Chen</div>
+                                    <div style="font-size: 0.8rem; color: var(--dark-gray);">PR Manager</div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn-outline" style="width: 100%; margin-top: 20px;">Contact Team</button>
+                    </div>
+
+                    <div class="card" style="background-color: var(--navy); color: white;">
+                        <h3 style="color: white; margin-bottom: 15px;">Need Help?</h3>
+                        <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 20px;">Contact our support team for
+                            any issues with your portal account.</p>
+                        <button class="btn-gold" style="width: 100%;">Support Center</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/portal.js"></script>
+</body>
+
+</html>
